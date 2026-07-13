@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Jane Doe",
+    "jobTitle": "Managing Director",
+    "organization": "BlackRock",
+    "category": "Investor",
+    "buyerRole": "Economic Buyer",
+    "owner": "Steven",
+    "email": "jane.doe@blackrock.com",
+    "phone": "+1 212 555 0199",
+    "relationshipScore": 88,
+    "lastInteraction": "Yesterday",
+    "nextTouch": "Tomorrow",
+    "followUpStatus": "Awaiting Us",
+    "openOpportunities": 2,
+    "tags": ["Gold", "Institutional"],
+    "commodity": "Gold",
+    "country": "United States",
+    "dateAdded": "2026-07-01"
+  },
+  {
+    "name": "Raj Patel",
+    "jobTitle": "Head of Commodities",
+    "organization": "Trafigura",
+    "category": "Partner",
+    "buyerRole": "Champion",
+    "owner": "Monty",
+    "email": "raj.patel@trafigura.com",
+    "phone": "+44 20 7946 0123",
+    "relationshipScore": 74,
+    "lastInteraction": "3 days ago",
+    "nextTouch": "Next week",
+    "followUpStatus": "Scheduled",
+    "openOpportunities": 1,
+    "tags": ["Commodities", "Partner"],
+    "commodity": "Oil & Gas",
+    "country": "Singapore",
+    "dateAdded": "2026-06-15"
+  }
+]
